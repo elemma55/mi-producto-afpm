@@ -23,10 +23,8 @@
 
 Objetivo: confirmar perfil y crear confianza.
 
-1. Cuéntame un poco de tu escuela — ¿en qué año vas y cuánto tiempo llevas
-   estudiando alemán?
-
-2. ¿Alemán es obligatorio en tu escuela o lo elegiste tú?
+1. Cuéntame de tu escuela — ¿en qué año vas, cuánto tiempo llevas con
+   alemán, y lo elegiste o es obligatorio?
 
    *(Si lo eligió: ¿qué te llevó a elegirlo?)*
 
@@ -56,6 +54,12 @@ Objetivo: confirmar perfil y crear confianza.
 5. ¿Hubo algún tema que dejaste para el final o que no alcanzaste a repasar?
    ¿Por qué?
 
+5b. Después de que te devuelven el examen calificado, ¿qué haces con él?
+    ¿Lo usas para preparar el siguiente parcial o lo guardas y ya?
+
+    *Probe:* ¿Recuerdas alguna vez haber revisado los errores del examen
+    anterior antes de estudiar para el siguiente?
+
 ---
 
 ### Meta 2 — ¿Sienten que fue suficiente? (8 min)
@@ -75,6 +79,9 @@ Objetivo: confirmar perfil y crear confianza.
 7. Cuando terminas de estudiar la noche antes, ¿cómo sabes si ya estás
    listo o si te falta algo?
 
+   *Probe:* ¿Hubo alguna vez que pensaste "ya estoy listo" y cuando viste
+   el resultado del examen resultó que no? Cuéntame qué pasó esa vez.
+
 ---
 
 ### Meta 3 — ¿Han buscado algo adicional? (8 min)
@@ -90,6 +97,8 @@ Objetivo: confirmar perfil y crear confianza.
    *Probes:*
    - ¿Qué te llevó a buscarlo?
    - ¿Lo seguiste usando o lo dejaste? ¿Por qué?
+   - *(Si lo dejó):* ¿Qué tendría que haber hecho esa herramienta diferente
+     para que la hubieras seguido usando?
 
 9. *(Si nunca buscó nada adicional):* ¿Hubo algún momento en que pensaste
    "necesito algo más que los apuntes" pero no lo buscaste? ¿Qué te detuvo?
@@ -148,3 +157,41 @@ calificación en un parcial reciente — tienen el dolor más fresco y son los
 que contradicen la creencia de forma más informativa.
 
 **Número:** 5–8 entrevistas o hasta saturación temática.
+
+---
+
+## Pretest notes
+
+**Fecha:** 2026-12-08
+**Persona:** Sofía Reyes (primary, 15–19, prepa particular CDMX)
+**Modo:** dry-run sintético completo
+
+**Cambios aplicados:**
+
+1. **P1–P2 fusionadas** — P2 era redundante: P1 de calentamiento libre ya
+   recogía si el alemán era obligatorio o elegido. La respuesta de Sofía lo
+   expuso de inmediato. Fusionadas en una sola pregunta de calentamiento.
+
+2. **Probe de episodio en P7** — sin probe, la pregunta producía abstracción
+   ("no tengo manera de saber"). Agregado: *¿Hubo alguna vez que pensaste
+   "ya estoy listo" y resultó que no?* Baja la pregunta a comportamiento
+   pasado concreto.
+
+3. **Probe de abandono en P8 (Meta 3)** — los probes originales cubrían
+   búsqueda activa y abandono, pero no indagaban *por qué* la herramienta
+   no sirvió. Agregado: *¿Qué tendría que haber hecho diferente para que
+   la hubieras seguido usando?* Captura el gap entre lo que encontraron y
+   lo que necesitaban.
+
+4. **Pregunta 5b agregada (comportamiento post-examen)** — ninguna pregunta
+   tocaba qué hace el alumno con el examen ya calificado. Sofía lo reveló
+   en P15 ("nunca hago nada con eso"). Ese es el activador principal de
+   lernja: examen calificado como insumo para los siguientes ejercicios.
+
+**Dejado sin cambiar a propósito:**
+
+- P13 ("si pudieras cambiar una sola cosa") — es especulativa, pero cumple
+  función de cierre y síntesis. Su valor es de orientación, no de evidencia;
+  se trata como tal en el análisis.
+- Duración estimada (35–40 min) — la adición de P5b agrega ~3 min; la
+  fusión de P1–P2 recupera ~2 min. Balance neto: sin cambio significativo.
