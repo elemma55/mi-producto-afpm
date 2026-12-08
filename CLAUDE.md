@@ -1,0 +1,1 @@
+- Presenta al Goethe-Institut como entidad que fija estándares de certificación de alemán, no como escuela.
