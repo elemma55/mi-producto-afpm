@@ -1,0 +1,79 @@
+# lernja
+
+mode: new · commercial
+
+App que acompaña al estudiante de alemán en dos horizontes de tiempo:
+los exámenes de su propia escuela (quizzes y parciales mensuales) y la
+certificación oficial Goethe-Institut (A1–C2, Fit in Deutsch, TestDaF,
+Goethe-Test PRO). Con base en las fechas conocidas de cada evaluación,
+lernja propone ejercicios de reforzamiento dirigidos a los temas y puntos
+débiles reales del alumno — con énfasis en gramática, el área que Duolingo
+y el repaso de apuntes no cubren en profundidad.
+
+Capa gratuita: el alumno indica su nivel (A1–C2), los temas del temario
+Goethe que necesita reforzar y las fechas de sus próximos quizzes o
+parciales; lernja genera ejercicios sin necesidad de subir materiales.
+Capa de pago: el alumno sube sus propios materiales (temario de su escuela,
+apuntes, exámenes calificados) y lernja personaliza los ejercicios a partir
+de sus errores reales. Cobro por suscripción mensual o créditos de IA.
+
+## Para quién
+
+Estudiantes de 15–18 años y adultos en México que se preparan para las
+certificaciones oficiales de alemán (Fit in Deutsch A1/A2, Goethe-Zertifikat
+B1–C2) o para los exámenes regulares de su propia escuela. Sus prepas
+adoptan el temario y estándares del Goethe-Institut — la entidad que dicta
+los lineamientos de certificación, no el lugar donde estudian. Para el
+segmento de preparatoria, el pago lo realizan los padres — directamente
+con tarjeta o depositando al alumno. El mercado de menores de 15 años se
+descarta por restricciones de uso de apps y reducción significativa del
+mercado potencial.
+
+## Referencia de certificaciones Goethe-Institut
+
+| Nivel | Examen adultos | Examen jóvenes | Uso principal |
+|-------|---------------|----------------|---------------|
+| A1 | Goethe-Zertifikat A1: Start Deutsch 1 | Fit in Deutsch 1 | Visa reagrupación familiar, Au Pair |
+| A2 | Goethe-Zertifikat A2 | Fit in Deutsch | Situaciones cotidianas |
+| B1 | Goethe-Zertifikat B1 | Goethe-Zertifikat B1 | Nacionalidad alemana, Ausbildung |
+| B2 | Goethe-Zertifikat B2 | Goethe-Zertifikat B2 | Empleos calificados, universidades |
+| C1 | Goethe-Zertifikat C1 | — | Entornos académicos exigentes |
+| C2 | Großes Deutsches Sprachdiplom | — | Dominio nativo, exime prueba adicional |
+
+Notas: Los certificados no caducan. A partir de B1, los módulos son independientes
+(se puede repetir solo la destreza reprobada). Certificaciones especializadas:
+TestDaF (acceso universitario B2–C1), Goethe-Test PRO (laboral, adaptativo A1–C2),
+Goethe-Test PRO Pflege (sector salud, B2).
+
+## Creencias no verificadas
+
+Ordenadas por impacto × incertidumbre — la primera es la siguiente a atacar.
+
+1. [product] [value] Los alumnos de preparatoria no cuentan con apoyo suficiente
+   fuera de sus clases de alemán en el colegio y buscarían activamente un
+   reforzamiento equivalente a clases particulares — no validado con usuarios reales.
+
+2. [product] [viability] Los padres no tienen contemplado en su presupuesto el
+   costo de clases particulares de alemán adicionales al colegio, lo que convierte
+   a lernja en una alternativa y no en un gasto extra — no hay datos de presupuesto
+   familiar disponibles.
+
+3. [product] [value] Los profesores de alemán de preparatorias particulares
+   recomendarían lernja a sus alumnos si perciben que complementa su clase en lugar
+   de competir con ellas o amenazar su empleo — no se ha hablado con profesores.
+
+4. [product] [value] Los alumnos que suban sus exámenes calificados usarán
+   activamente el ciclo de retroalimentación (error → ejercicio generado) en lugar
+   de abandonar el flujo tras la primera sesión — riesgo de adopción no probado.
+
+5. [product] [value] La comparación con Duolingo como referencia de precio no es
+   relevante para el segmento de preparatorias particulares: los padres no perciben
+   Duolingo como una herramienta seria para el aprendizaje de idiomas.
+
+6. [opportunity: reforzamiento-pertinente] [value] Los alumnos que reciben ejercicios
+   alineados a sus temas débiles y fecha de examen perciben una mejora en su resultado
+   y la atribuyen a la práctica con lernja — no probado.
+
+7. [opportunity: reforzamiento-pertinente] [viability] El problema es suficientemente
+   doloroso para que al menos un segmento pague antes de ver resultados, solo con la
+   promesa de práctica pertinente — no probado.
