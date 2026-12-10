@@ -3,7 +3,7 @@
 > "No necesito entender cómo funciona la app — necesito saber que mi hija va a pasar el examen."
 
 - **Role:** Madre de familia, hija de 16 años cursa alemán en prepa particular
-- **Type:** secondary
+- **Type:** tertiary — decide y paga; no usa el producto (corregido 2026-12-09, ver corrections.md)
 - **Age range:** 44–52
 - **Location:** Ciudad de México, Guadalajara o Monterrey — NSE AB
 - **Industry:** —
@@ -13,7 +13,7 @@
 ## Goals
 
 - Que su hija apruebe el año y no baje el promedio por alemán
-- Encontrar un apoyo que sea más serio y estructurado que Duolingo pero menos caro que un profesor particular ($800–$1,500 MXN/hora en zonas de alto nivel socioeconómico)
+- Encontrar un apoyo que sea más serio y estructurado que Duolingo pero menos caro que un profesor particular ($450–$600 MXN por sesión según padres reales — ver personas/gabriela-trevino.md)
 - Pagar algo una vez y no tener que estar encima de que la niña lo use
 - Ver algún indicador de que la herramienta está funcionando — avance, notas, algo concreto
 

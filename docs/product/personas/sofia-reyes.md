@@ -1,5 +1,7 @@
 # Sofía Reyes
 
+> ⚠️ **Retirada 2026-12-09.** Reemplazada por [mariana-ortega.md](mariana-ortega.md) (derived), que cubre el mismo segmento con evidencia real. La evidencia contradice su dolor principal: el problema está en el formato y la alineación con la clase, no en la gramática de fondo. Se conserva como registro de la hipótesis original; no usar en críticas ni paneles.
+
 > "Si no entiendo por qué cambia el artículo, de nada me sirve memorizar la regla."
 
 - **Role:** Estudiante de preparatoria, 3er año, alemán como materia obligatoria

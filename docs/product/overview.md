@@ -79,11 +79,30 @@ Ordenadas por impacto × incertidumbre — la primera es la siguiente a atacar.
    Duolingo como una herramienta seria para el aprendizaje de idiomas.
    — weakened by [evidence/insights/2026-12-09-1808-insights-entrevistas-alumnos-padres.md] (2026-12-09)
 
-7. [opportunity: reforzamiento-pertinente] [value] Los alumnos que reciben ejercicios
-   alineados a sus temas débiles y fecha de examen perciben una mejora en su resultado
-   y la atribuyen a la práctica con lernja — no probado.
+7. [opportunity: reforzamiento-pertinente] [value] Los alumnos que practican antes de
+   un parcial con ejercicios en el formato de su examen y limitados a lo que vieron en
+   clase pierden menos puntos en los temas que practicaron que en los que no practicaron,
+   y lo atribuyen a esa práctica — no probado.
+   (Reformulada 2026-12-09; antes: "perciben una mejora al recibir ejercicios alineados a
+   sus temas débiles y fecha de examen".)
 
-8. [opportunity: reforzamiento-pertinente] [viability] El problema es suficientemente
-   doloroso para que al menos un segmento pague antes de ver resultados, solo con la
-   promesa de práctica pertinente — no probado.
-   — weakened by [evidence/insights/2026-12-09-1804-analisis-encuesta-reforzamiento.md] (2026-12-09)
+8. [opportunity: reforzamiento-pertinente] [viability] Después de ver un diagnóstico
+   legible de los errores de su hijo, al menos un tercio de los padres paga una
+   suscripción mensual y la mantiene dos meses o más, aunque el uso se concentre en las
+   semanas de parcial — no probado.
+   (Reformulada 2026-12-09 desde "al menos un segmento paga antes de ver resultados, solo
+   con la promesa de práctica pertinente", que quedó weakened by
+   [evidence/insights/2026-12-09-1804-analisis-encuesta-reforzamiento.md].)
+
+9. [feature: practica-formato-examen] [value] La semana antes de un parcial, al menos 3 de
+   cada 5 alumnos saben qué entra y lo pueden capturar (foto del aviso o de la página) sin
+   ayuda del profesor — no probado. Origen:
+   [opportunities/reforzamiento-pertinente/solutions.md].
+
+10. [feature: practica-formato-examen] [usability] Sin recordatorios, al menos 3 de cada 5
+    alumnos completan dos sesiones de práctica en la semana previa al parcial — no probado.
+    Origen: [opportunities/reforzamiento-pertinente/solutions.md].
+
+11. [feature: diagnostico-padre] [value] Un padre que no habla alemán, tras leer el
+    diagnóstico, puede decir con sus palabras qué está fallando su hijo y qué se va a
+    practicar — no probado. Origen: [opportunities/reforzamiento-pertinente/solutions.md].
