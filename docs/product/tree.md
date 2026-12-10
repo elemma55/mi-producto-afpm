@@ -6,15 +6,16 @@
 
 | # | Creencia | Alcance | Riesgo | Estado |
 |---|----------|---------|--------|--------|
-| 1 | Alumnos sin apoyo fuera de clase | [product] | [value] | sin tocar |
-| 2 | Padres sin presupuesto para clases particulares | [product] | [viability] | sin tocar |
-| 3 | Profesores recomendarían la app | [product] | [value] | sin tocar |
-| 4 | Ciclo error → ejercicio usado activamente | [product] | [value] | sin tocar |
-| 5 | Duolingo no es referencia de precio válida | [product] | [value] | sin tocar |
-| 6 | Perciben mejora y la atribuyen a lernja | [opportunity: reforzamiento-pertinente] | [value] | sin tocar |
-| 7 | Disposición a pagar antes de ver resultados | [opportunity: reforzamiento-pertinente] | [viability] | sin tocar |
+| 1 | Alumnos tienen acceso a sus exámenes calificados | [product] | [viability] | sin tocar (nueva) |
+| 2 | Alumnos sin apoyo fuera de clase | [product] | [value] | weakened (entrevistas 2026-12-09) |
+| 3 | Padres sin presupuesto para clases particulares | [product] | [viability] | weakened (entrevistas 2026-12-09) |
+| 4 | Profesores recomendarían la app | [product] | [value] | sin tocar |
+| 5 | Ciclo error → ejercicio usado activamente | [product] | [value] | sin tocar |
+| 6 | Duolingo no es referencia de precio válida | [product] | [value] | weakened (entrevistas 2026-12-09) |
+| 7 | Perciben mejora y la atribuyen a lernja | [opportunity: reforzamiento-pertinente] | [value] | sin tocar |
+| 8 | Disposición a pagar antes de ver resultados | [opportunity: reforzamiento-pertinente] | [viability] | weakened (encuesta 2026-12-09) |
 
-Creencias confirmadas: 0 · contradichas: 0 · debilitadas: 0 · sin tocar: 7
+Creencias confirmadas: 0 · contradichas: 0 · debilitadas: 4 · sin tocar: 4
 
 ## Personas
 

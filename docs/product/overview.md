@@ -49,31 +49,41 @@ Goethe-Test PRO Pflege (sector salud, B2).
 
 Ordenadas por impacto × incertidumbre — la primera es la siguiente a atacar.
 
-1. [product] [value] Los alumnos de preparatoria no cuentan con apoyo suficiente
+1. [product] [viability] Los alumnos tienen acceso a sus exámenes calificados (con
+   respuestas y correcciones) y están dispuestos a subirlos, lo que hace viable el
+   insumo de la capa de pago — 4/8 alumnos entrevistados no conservan el examen y hay
+   objeciones de privacidad; agregada a partir de
+   [evidence/insights/2026-12-09-1808-insights-entrevistas-alumnos-padres.md].
+
+2. [product] [value] Los alumnos de preparatoria no cuentan con apoyo suficiente
    fuera de sus clases de alemán en el colegio y buscarían activamente un
    reforzamiento equivalente a clases particulares — no validado con usuarios reales.
+   — weakened by [evidence/insights/2026-12-09-1808-insights-entrevistas-alumnos-padres.md] (2026-12-09)
 
-2. [product] [viability] Los padres no tienen contemplado en su presupuesto el
+3. [product] [viability] Los padres no tienen contemplado en su presupuesto el
    costo de clases particulares de alemán adicionales al colegio, lo que convierte
    a lernja en una alternativa y no en un gasto extra — no hay datos de presupuesto
    familiar disponibles.
+   — weakened by [evidence/insights/2026-12-09-1808-insights-entrevistas-alumnos-padres.md] (2026-12-09)
 
-3. [product] [value] Los profesores de alemán de preparatorias particulares
+4. [product] [value] Los profesores de alemán de preparatorias particulares
    recomendarían lernja a sus alumnos si perciben que complementa su clase en lugar
    de competir con ellas o amenazar su empleo — no se ha hablado con profesores.
 
-4. [product] [value] Los alumnos que suban sus exámenes calificados usarán
+5. [product] [value] Los alumnos que suban sus exámenes calificados usarán
    activamente el ciclo de retroalimentación (error → ejercicio generado) en lugar
    de abandonar el flujo tras la primera sesión — riesgo de adopción no probado.
 
-5. [product] [value] La comparación con Duolingo como referencia de precio no es
+6. [product] [value] La comparación con Duolingo como referencia de precio no es
    relevante para el segmento de preparatorias particulares: los padres no perciben
    Duolingo como una herramienta seria para el aprendizaje de idiomas.
+   — weakened by [evidence/insights/2026-12-09-1808-insights-entrevistas-alumnos-padres.md] (2026-12-09)
 
-6. [opportunity: reforzamiento-pertinente] [value] Los alumnos que reciben ejercicios
+7. [opportunity: reforzamiento-pertinente] [value] Los alumnos que reciben ejercicios
    alineados a sus temas débiles y fecha de examen perciben una mejora en su resultado
    y la atribuyen a la práctica con lernja — no probado.
 
-7. [opportunity: reforzamiento-pertinente] [viability] El problema es suficientemente
+8. [opportunity: reforzamiento-pertinente] [viability] El problema es suficientemente
    doloroso para que al menos un segmento pague antes de ver resultados, solo con la
    promesa de práctica pertinente — no probado.
+   — weakened by [evidence/insights/2026-12-09-1804-analisis-encuesta-reforzamiento.md] (2026-12-09)
